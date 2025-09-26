@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Akademik - Naga Kalcer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span class="logo-text">AKADEMIK</span>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#beranda" class="active"><i class="fas fa-home"></i> Beranda</a></li>
+                    
+                    <li class="dropdown-toggle" onclick="toggleDropdown(this)">
+                        <a href="#"><i class="fas fa-database"></i> Data <i class="fas fa-caret-down dropdown-icon"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#data-siswa" id="link-data-siswa"><i class="fas fa-user-graduate"></i> Siswa</a></li>
+                            <li><a href="#data-kelas" id="link-data-kelas"><i class="fas fa-chalkboard-teacher"></i> Kelas</a></li>
+                            <li><a href="#data-jurusan" id="link-data-jurusan"><i class="fas fa-code-branch"></i> Jurusan</a></li>
+                            <li><a href="#data-mapel" id="link-data-mapel"><i class="fas fa-book"></i> Mata Pelajaran</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="header">
+                <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+                <div class="profile">
+                    <span class="profile-name">Admin Naga</span>
+                    <i class="fas fa-user-circle profile-icon"></i>
+                </div>
+            </header>
+            
+            <section id="content-area">
+                <article id="beranda" class="content-page active-page">
+                    <h2 class="page-title">Beranda Dashboard</h2>
+                    <p class="subtitle">Selamat datang di sistem informasi akademik modern.</p>
+
+                    <div class="search-section">
+                        <h3>Cari Data Cepat</h3>
+                        <div class="search-box">
+                            <input type="text" placeholder="Cari Siswa, Kelas, Mata Pelajaran, atau Jurusan...">
+                            <button><i class="fas fa-search"></i> Cari</button>
+                        </div>
+                    </div>
+                    
+                    <div class="info-cards">
+                        <div class="card" onclick="document.getElementById('link-data-siswa').click()">
+                            <i class="fas fa-user-graduate card-icon"></i>
+                            <h4>Siswa</h4>
+                            <p>Lihat data lengkap siswa.</p>
+                        </div>
+                        <div class="card" onclick="document.getElementById('link-data-kelas').click()">
+                            <i class="fas fa-chalkboard-teacher card-icon"></i>
+                            <h4>Kelas</h4>
+                            <p>Kelola daftar kelas.</p>
+                        </div>
+                        <div class="card" onclick="document.getElementById('link-data-mapel').click()">
+                            <i class="fas fa-book card-icon"></i>
+                            <h4>Mata Pelajaran</h4>
+                            <p>Daftar semua mata pelajaran.</p>
+                        </div>
+                        <div class="card" onclick="document.getElementById('link-data-jurusan').click()">
+                            <i class="fas fa-code-branch card-icon"></i>
+                            <h4>Jurusan</h4>
+                            <p>Detail Jurusan tersedia.</p>
+                        </div>
+                    </div>
+                </article>
+                
+                <article id="data-siswa" class="content-page">
+                    <h2 class="page-title">Data Siswa</h2>
+                    <p class="subtitle">Tabel data siswa, Jurusan: PPLG, BCF, TO, TPFL, ANIMASI.</p>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>NIK</th>
+                                    <th>Nama Siswa</th>
+                                    <th>Jurusan</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>001</td><td>M.Aditya Saputra</td><td>PPLG</td></tr>
+                                <tr><td>002</td><td>Rafli</td><td>BCF</td></tr>
+                                <tr><td>003</td><td>M.Alif Fatir Syabani</td><td>TO</td></tr>
+                                <tr><td>004</td><td>Bramantyo Arsya</td><td>TPFL</td></tr>
+                                <tr><td>005</td><td>M.Candra Kusuma</td><td>ANIMASI</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+
+                <article id="data-kelas" class="content-page">
+                    <h2 class="page-title">Data Kelas</h2>
+                    <p class="subtitle">Daftar kelas yang tersedia.</p>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Kode Kelas</th>
+                                    <th>Nama Kelas</th>
+                                    <th>Wali Kelas</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>X-PPLG 1</td><td>Kelas 10 PPLG 1</td><td>Bapak A</td></tr>
+                                <tr><td>XI-BCF 2</td><td>Kelas 11 BCF 2</td><td>Ibu B</td></tr>
+                                <tr><td>XII-TO 3</td><td>Kelas 12 TO 3</td><td>Bapak C</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+                
+                <article id="data-mapel" class="content-page">
+                    <h2 class="page-title">Data Mata Pelajaran</h2>
+                    <p class="subtitle">Daftar mata pelajaran yang diajarkan.</p>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Kode Mapel</th>
+                                    <th>Nama Mata Pelajaran</th>
+                                    <th>Jurusan Terkait</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>MTK101</td><td>Matematika</td><td>Semua</td></tr>
+                                <tr><td>PROGWEB</td><td>Pemrograman Web</td><td>PPLG</td></tr>
+                                <tr><td>KEU101</td><td>Akuntansi Dasar</td><td>BCF</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+                
+                <article id="data-jurusan" class="content-page">
+                    <h2 class="page-title">Data Jurusan</h2>
+                    <p class="subtitle">Spesialisasi bidang keahlian.</p>
+                    <div class="jurusan-list">
+                        <div class="jurusan-item">PPLG - Pengembangan Perangkat Lunak & Gim</div>
+                        <div class="jurusan-item">BCF - Bisnis Daring & Pemasaran</div>
+                        <div class="jurusan-item">TO - Teknik Otomotif</div>
+                        <div class="jurusan-item">TPFL - Teknik Pengelasan & Fabrikasi Logam</div>
+                        <div class="jurusan-item">ANIMASI - Animasi</div>
+                    </div>
+                </article>
+                
+            </section>
+
+            <footer class="footer">
+                &copy; 2024 Dashboard Akademik. Dibuat dengan semangat <strong>Naga Kalcer</strong>.
+            </footer>
+            
+        </main>
+    </div>
+
+    <script>
+        // JS untuk Dropdown Sidebar
+        function toggleDropdown(element) {
+            element.classList.toggle('open');
+            element.querySelector('.dropdown-menu').classList.toggle('active');
+        }
+
+        // JS untuk Toggle Sidebar (Responsif)
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.sidebar').classList.toggle('collapsed');
+        });
+        
+        // JS untuk Pindah Konten
+        document.querySelectorAll('.sidebar-nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Jangan lakukan preventDefault untuk link dropdown
+                if (this.parentElement.classList.contains('dropdown-toggle')) {
+                    return;
+                }
+                
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                
+                // Hapus kelas aktif dari semua link dan halaman
+                document.querySelectorAll('.sidebar-nav a').forEach(l => l.classList.remove('active'));
+                document.querySelectorAll('.content-page').forEach(p => p.classList.remove('active-page'));
+                
+                // Tambahkan kelas aktif ke link yang diklik dan halaman target
+                this.classList.add('active');
+                document.getElementById(targetId).classList.add('active-page');
+            });
+        });
+    </script>
+</body>
+</html>
